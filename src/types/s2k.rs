@@ -582,9 +582,9 @@ impl Serialize for StringToKey {
 
 #[cfg(test)]
 mod tests {
-    use chacha20::ChaCha8Rng;
     use proptest::prelude::*;
     use rand::{
+        rngs::ChaCha8Rng,
         SeedableRng,
         distr::{Alphanumeric, SampleString},
     };
